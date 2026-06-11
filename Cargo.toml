@@ -1,0 +1,9 @@
+[package]
+name = "dtn3r"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+calamine = "0.35.0" # Excel reader
+tera = "1.20"     # Jinja2 template engine
+serde = { version = "1.0", features = ["derive"] }
